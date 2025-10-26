@@ -1,0 +1,2 @@
+-- create mcp server with timer so it will send the responce for every given interval to the client.
+-- 
